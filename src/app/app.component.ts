@@ -5,12 +5,10 @@ import { Component } from '@angular/core';
   standalone: true,
   imports: [],
   template: `
-    <h1>Welcome to {{title}}!</h1>
-
-    
+    <h1>Hello World!</h1>
   `,
   styleUrl: './app.component.css'
 })
 export class AppComponent {
-  title = 'angular.io-example';
+  title = 'homes';
 }
